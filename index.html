@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UI Starter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>Tasks</h1>
+        <button id="theme-toggle" type="button" class="ghost">Switch theme</button>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <label class="visually-hidden" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="What needs doing?" autocomplete="off" required />
+        <button type="submit">Add</button>
+      </form>
+
+      <div class="toolbar" role="group" aria-label="Filter tasks">
+        <button type="button" class="ghost" data-filter="all">All</button>
+        <button type="button" class="ghost" data-filter="active">Active</button>
+        <button type="button" class="ghost" data-filter="done">Done</button>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+
+      <footer class="app-footer">
+        <p id="task-summary" aria-live="polite"></p>
+        <button id="clear-done" type="button" class="ghost" hidden>Clear done</button>
+      </footer>
+    </main>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

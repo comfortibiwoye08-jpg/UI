@@ -1,0 +1,14 @@
+{
+  "name": "ui",
+  "version": "0.1.0",
+  "description": "A small, dependency-free web UI starter: a task list with filters, saved state and a light/dark theme.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
